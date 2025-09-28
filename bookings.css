@@ -1,0 +1,161 @@
+/* General Layout */
+body {
+  background: linear-gradient(to bottom, #4CAF50, #2e7d32);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-container {
+  display: flex;
+  gap: 20px;
+  width: 95%;
+  margin: 30px auto;
+  flex-wrap: wrap;
+}
+.title{
+  margin: 0;
+}
+
+.container {
+    width: 95%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+.back-btn {
+   
+    padding: 10px 20px;
+    background-color: #1b5e20; /* dark green */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    align-items: center;
+    border-radius: 6px;
+    justify-content: space-between;
+    transition: background-color 0.3s ease;
+    
+}
+
+.back-btn:hover {
+    background-color: #388e3c; /* lighter green on hover */
+}
+
+/* Headings */
+h2, h3 {
+    text-align: center;
+    color: #006400;
+}
+
+/* Table Styling */
+.bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.bookings-table th, .bookings-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.bookings-table th {
+    background: #006400;
+    color: #fff;
+}
+
+.bookings-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+
+
+/* Update Section */
+.update-section {
+    margin-top: 30px;
+    padding: 20px;
+    border: 2px solid #006400;
+    border-radius: 10px;
+    background: #f0fff0;
+}
+
+.update-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.update-section input, 
+.update-section select, 
+.update-section button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.update-section button {
+    background: #006400;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.update-section button:hover {
+    background: #228b22;
+}
+tr:hover {background-color: #D6EEEE;}
+.bookings-table {
+    width: 100%;
+    border-collapse: collapse; /* removes double borders */
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.bookings-table th, .bookings-table td {
+    border: 2px solid #333; /* solid borders */
+    padding: 12px;
+}
+
+.bookings-table thead {
+    background-color: #444;  /* dark header */
+    color: white;
+}
+
+.bookings-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* zebra striping */
+}
+
+.bookings-table tbody tr:hover {
+    background-color: #e0e0e0; /* highlight on hover */
+    transition: 0.2s;
+}
+
+.bookings-table td button {
+    background-color: #007bff;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bookings-table td button:hover {
+    background-color: #0056b3;
+}
+.bookings-table tbody tr:hover {
+    background-color: #c8e6c9;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}

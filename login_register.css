@@ -1,0 +1,146 @@
+/* General body styling */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(to bottom, #e2e2e2, #015b25);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Wrapper with branding + form */
+.wrapper {
+    text-align: center;
+    color: white;
+}
+
+/* Branding section */
+.brand img {
+    height: 80px;
+    margin-bottom: 10px;
+}
+.brand h2 {
+    margin: 5px 0;
+    font-size: 28px;
+    letter-spacing: 6px;
+}
+.brand p {
+    margin: 0 0 20px 0;
+    font-size: 14px;
+    color: #e0f2f1;
+}
+
+/* Card container */
+.container { 
+    max-width: 400px; 
+    background: #fff; 
+    padding: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+    margin: auto;
+}
+
+/* Tabs (Login / Register buttons) */
+.tabs { 
+    display: flex; 
+    margin-bottom: 20px; 
+    border-radius: 8px;
+    overflow: hidden;
+}
+.tabs button { 
+    flex: 1; 
+    padding: 12px; 
+    border: none; 
+    background: #f1f1f1; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: all 0.3s ease;
+}
+.tabs button.active { 
+    background: #2e7d32;
+    color: #fff; 
+}
+.tabs button:hover {
+    background: #388e3c;
+    color: #fff;
+}
+
+/* Forms */
+form { 
+    display: none; 
+    animation: fadeIn 0.4s ease-in-out;
+}
+form.active { 
+    display: block; 
+}
+/* Center and resize logo */
+.logo-wrapper {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.logo {
+    max-width: 100px;     /* adjust size */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* Inputs */
+input { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 10px 0; 
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border 0.3s;
+}
+input:focus {
+    border: 1px solid #2e7d32;
+    outline: none;
+}
+
+/* Error & Success messages */
+.error { 
+    color: #c62828; 
+    background: #ffebee;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.success { 
+    color: #2e7d32; 
+    background: #e8f5e9;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Submit button */
+button[type=submit] { 
+    width: 100%; 
+    padding: 12px; 
+    background: #2e7d32; 
+    color: #fff; 
+    border: none; 
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer; 
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+button[type=submit]:hover { 
+    background: #1b5e20; 
+    transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}

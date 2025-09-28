@@ -1,0 +1,371 @@
+/* --- RESET & BASE --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f2f5f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  background-color: #015b25;
+  color: white;
+  padding: 24px 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border-radius: 0 0 10px 10px;
+}
+
+.navbar a {
+  color: #f8f8f8;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  margin-left: 20px;
+  font-size: 18px;
+  background-color: #006666;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  background-color: #004c4c;
+  transform: scale(1.08);
+}
+
+/* --- CONTAINER --- */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border: 2px solid black;
+}
+
+.main-title {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 28px;
+  color: #015b25;
+  font-weight: 700;
+  position: relative;
+}
+
+.main-title::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #008C45;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* --- ALBUM SELECTION --- */
+.album-selection {
+  margin-bottom: 40px;
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.album-item {
+  background: #fefefe;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s;
+}
+
+.album-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+.album-item h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00723d;
+  font-size: 20px;
+}
+
+.album-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.album-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f5f9;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.album-image {
+  width: 60px;
+  height: auto;
+  margin-right: 12px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.album-quantity {
+  width: 50px;
+  padding: 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* --- FORM SECTIONS --- */
+.payment-section,
+.date-section,
+.styled-order-section {
+  margin-top: 35px;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #008C45;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.styled-dropdown,
+.styled-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+}
+
+.styled-order-description {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.send-photo-button {
+  padding: 12px 24px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.send-photo-button:hover {
+  background-color: #388e3c;
+}
+
+.wrap {
+  margin-top: 20px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.wrap h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #015b25;
+}
+
+.wrap .lead {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 15px;
+  color: #555;
+}
+
+/* === CALENDAR NAVIGATION === */
+.calendar-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendar-nav button {
+  background: #008C45;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.calendar-nav button:hover {
+  background: #005f2f;
+  transform: scale(1.05);
+}
+
+#calendarMonth {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* === CALENDAR GRID === */
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#calendar div {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#calendar div:hover {
+  background: #c6f6d5;
+  transform: translateY(-2px);
+}
+
+#calendar .today {
+  background: #008C45;
+  color: white;
+  font-weight: 700;
+}
+
+#calendar .booked {
+  background: #e57373;
+  color: white;
+  cursor: not-allowed;
+}
+
+#calendar .available {
+  background: #a7f3d0;
+  color: #015b25;
+}
+
+/* === CONTROLS === */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.controls label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+.controls input[type="date"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.controls button {
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#bookDateBtn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 16px;
+  font-size: 18px;
+  background: #008C45;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#bookDateBtn:hover {
+  background: #388e3c;
+  transform: translateY(-2px);
+}
+
+
+
+
+/* --- ORDER SUMMARY BUTTON --- */
+.order-summary {
+  width: 100%;
+  margin-top: 30px;
+  padding: 16px;
+  font-size: 18px;
+  background: #008C45;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.order-summary:hover {
+  background: #005f2f;
+  transform: translateY(-2px);
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+  .album-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .navbar a {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .container {
+    padding: 24px;
+  }
+}

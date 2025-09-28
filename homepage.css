@@ -1,0 +1,134 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e0f2f7, #f0f0f0);
+}
+/* Header styles */
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2e7d32;
+  padding: 15px 20px;
+  color: white;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+/* Profile dropdown */
+.profile-dropdown {
+  position: relative;
+}
+
+.profile-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  overflow: hidden;
+  min-width: 160px;
+  z-index: 1000;
+}
+
+.profile-menu a {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  transition: background 0.2s;
+}
+
+.profile-menu a:hover {
+  background: #f1f1f1;
+}
+
+/* Show dropdown when active */
+.profile-dropdown.active .profile-menu {
+  display: block;
+}
+
+/* Content section */
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 30px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    width: auto;
+    height: 250px;
+    max-width: 350px;
+    margin-right: 40px;
+}
+
+.text-container {
+    text-align: left;
+}
+
+.title {
+    font-size: 70px;
+    color: #000000;
+    margin-bottom: 5px;
+    letter-spacing: 30px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    letter-spacing:4px;
+    margin-top: 10px;
+}
+
+.subtitle span{
+    color: #fffb00;
+    font-weight: bold;
+}
+
+
+.album-button {
+  padding: 10px 20px;
+  background: #2e7d32;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.album-button:hover {
+  background: #1b5e20;
+}
+
+.logo-container img {
+  height: 50px;   /* adjust size */
+  width: auto;
+  display: block;
+}

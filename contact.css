@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #e2e2e2, #015b25);
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  .logo-box img {
+    width:400px;
+    height: auto;
+  }
+  
+  .company-info h1 {
+    font-size: 70px;
+    color: #000000;
+    margin-bottom: 5px;
+    letter-spacing: 90px;
+    font-weight: bold;
+  }
+  
+  .company-info h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    letter-spacing:4px;
+  }
+  
+  .company-info h3 span {
+    color: #fffb00;
+    font-weight: bold;
+  }
+  
+  .address {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #fff;
+  }
+  
+  .slogan {
+    margin-top: 30px;
+    align-content: center;
+  }
+  
+  .slogan p {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .slogan strong {
+    font-weight: bold;
+    color: black;
+  }
+
+  .socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* space between each social link */
+    padding: 20px;
+    flex-wrap: wrap; /* allows wrap on smaller screens */
+  }
+  
+  .social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+
+  .social-item:hover {
+    transform: translateY(-3px);
+    color: #015b25;
+  }
+  
+  
+  .social-item img {
+    width: 24px;
+    height: auto;
+    transition: filter 0.3s ease;
+     border-radius: 10  px;
+  }
+  
+  .social-item:hover img {
+    filter: brightness(1.2);
+  }
+  
+  .social-item p {
+    margin: 0;
+    font-size: 14px;
+    color: #fff;
+  }
+
+  .quick-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 10px;
+    flex-wrap: wrap;
+    color: #fff;
+  }
+  .copy{
+    text-align: center;
+    padding: 5px;
+    font-size: 15px;
+    color: #fff;
+  }
+  
+  /* Responsive Layout Adjustments */
+@media (max-width: 1024px) {
+  .logo-box img {
+    width: 300px;
+  }
+
+  .company-info h1 {
+    font-size: 50px;
+    letter-spacing: 20px;
+  }
+
+  .company-info h3 {
+    font-size: 18px;
+  }
+
+  .slogan p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .company-info h1 {
+    font-size: 40px;
+    letter-spacing: 90px;
+  }
+
+  .company-info h3 {
+    font-size: 16px;
+  }
+
+  .logo-box img {
+    width: 250px;
+  }
+
+  .slogan {
+    margin-top: 20px;
+  }
+
+  .socials {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .social-item {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  .logo-box img {
+    width: 180px;
+  }
+
+  .company-info h1 {
+    font-size: 32px;
+    letter-spacing: 5px;
+  }
+
+  .company-info h3 {
+    font-size: 14px;
+  }
+
+  .slogan p {
+    font-size: 0.95rem;
+  }
+
+  .social-item p {
+    font-size: 13px;
+  }
+}

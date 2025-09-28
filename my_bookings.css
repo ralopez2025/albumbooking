@@ -1,0 +1,152 @@
+/* === Reset === */
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background: #f5f7fb;
+    color: #333;
+}
+
+
+/* === Top Navigation === */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2e7d32;
+    padding: 12px 24px;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    color: white;
+    top: 0;
+    z-index: 100;
+}
+
+.top-nav nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    font-weight: 500;
+}
+.top-nav nav a:hover {
+    color: #2563eb;
+}
+.top-nav .user-info {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* === Layout === */
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.layout main {
+    flex: 1;
+    padding: 20px;
+}
+.user {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* === Sidebar === */
+.sidebar {
+  width: 240px;
+  padding: 24px 18px;
+  background: #ffffff;
+  border-right: 1px solid #e9eef4;
+  box-sizing: border-box;
+  min-height: 100vh;
+  border: solid black;
+  border-radius: 12px;
+}
+
+
+.sidebar h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #111827;
+    align-items: center;
+}
+.sidebar a {
+    display: block;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+.sidebar a:hover {
+    background: #2e7d32;
+}
+/* === Main Content === */
+.content {
+  flex: 1;                /* occupy remaining space */
+  padding: 24px 36px;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+.content h2 {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.logo-container img {
+  height: 50px;   /* adjust size */
+  width: auto;
+  display: block;
+}
+/* === Booking Card (same as before, adjusted) === */
+.booking-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two equal columns */
+  gap: 12px 20px; /* row and column spacing */
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border: 2px solid black;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.content hr { 
+    margin: 10px 0 20px; 
+    border: none; 
+    border-top: 1px solid #f0f2f5;
+}
+
+
+.booking-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    background: #f9fafb;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 2px solid #f0f0f0;
+}
+.booking-card strong {
+    display: block;
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 3px;
+    font-weight: 500;
+}
+.booking-card p:last-child {
+    background: #ecfdf5;
+    color: #047857;
+    font-weight: 600;
+    border: 1px solid #a7f3d0;
+}

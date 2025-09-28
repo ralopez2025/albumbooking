@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf5ea, #c8e6c9);
+    margin: 0;
+    padding: 20px;
+    color: #2e2e2e;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border-top: 8px solid #2e7d32; /* dark green top border */
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;   /* allows horizontal scroll if table is too wide */
+}
+
+h2 {
+    text-align: center;
+    color: #1b5e20;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+h3 {
+    margin-top: 30px;
+    color: #2e7d32;
+    border-left: 6px solid #4caf50;
+    padding-left: 10px;
+}
+
+p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+table th, table td {
+    border: 1px solid #388e3c;
+    padding: 12px;
+    text-align: center;
+}
+
+table thead th {
+    background-color: #2e7d32;
+    color: #fff;
+    font-weight: bold;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f1f8e9;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+table tbody tr:hover {
+    background-color: #dcedc8;
+    transition: 0.3s;
+}
+
+
+
+/* Rush Fee Highlight */
+.rush-fee {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    padding: 12px;
+    border-radius: 8px;
+    color: #e65100;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Final Total Highlight */
+.final-total {
+    background: #e8f5e9;
+    border: 1px solid #66bb6a;
+    padding: 15px;
+    border-radius: 8px;
+    color: #1b5e20;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Back button */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: #2e7d32;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+a:hover {
+    background: #1b5e20;
+}
